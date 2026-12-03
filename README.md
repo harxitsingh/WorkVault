@@ -5,7 +5,6 @@ A web-based freelancer marketplace project designed to bring clients and freelan
 
 🔗 **Live Demo:** [WorkVault](https://work-vault-kappa.vercel.app/)
 
----
 
 ## 📌 Project Overview
 
