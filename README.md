@@ -22,7 +22,6 @@ The project focuses on building a user-friendly interface, organizing marketplac
 > Update this list to match the features that are actually implemented in your project.
 
 ## 🛠️ Tech Stack
-
 Add the technologies actually used in this project.
 
 - **Frontend:** React.js, JavaScript, HTML, CSS
