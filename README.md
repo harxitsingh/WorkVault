@@ -13,7 +13,6 @@ WorkVault is a freelancer marketplace web application developed to explore how c
 The project focuses on building a user-friendly interface, organizing marketplace workflows, and applying full-stack web development concepts in a practical application.
 
 ## ✨ Features
-
 - 🖥️ Responsive web interface
 - 🤝 Freelancer marketplace concept
 - 🧭 User-friendly navigation and layout
