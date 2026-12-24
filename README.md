@@ -1,7 +1,7 @@
 
 # WorkVault — Freelancer Marketplace
 
-A web-based freelancer marketplace project designed to bring clients and freelancers together through a single platform.
+A web-based freelancer marketplace project designed to bring clients and freelancers together through a single platform
 
 🔗 **Live Demo:** [WorkVault](https://work-vault-kappa.vercel.app/)
 
