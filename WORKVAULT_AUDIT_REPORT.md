@@ -6,7 +6,6 @@
 **Target Environment:** Node.js (v20+), Express.js (v4.21), MongoDB / Mongoose (v9.10), React 19, Vite 8, Tailwind CSS v4  
 
 ---
-
 ## 1. Executive Summary
 
 ### 1.1 Overall Project Health
